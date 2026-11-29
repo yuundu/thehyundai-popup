@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27 13:24 KST",
-  "as_of": "2026-11-27",
+  "generated_at": "2026-11-30 07:26 KST",
+  "as_of": "2026-11-30",
   "store": "더현대 서울",
   "popups": [
     {
@@ -24,13 +24,16 @@
       "confidence": 62
     },
     {
-      "id": "국가-전통문화상품",
-      "name": "국가 전통문화상품",
+      "id": "드림-하이브-아티스트-시즌그리팅",
+      "name": "드림 하이브 아티스트 시즌그리팅",
       "floor": "B1",
-      "category": "fashion",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-29",
+      "category": "season",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-13",
       "venue": "지하 1층 팝업 아이코닉",
+      "tags": [
+        "upcoming"
+      ],
       "sources": [
         {
           "name": "팝업나우",
@@ -39,31 +42,7 @@
         }
       ],
       "confidence": 62,
-      "status": [
-        "ending"
-      ],
-      "d_day": 2
-    },
-    {
-      "id": "아이-취향이-머무는-집-k-craft-하우스",
-      "name": "아이 취향이 머무는 집, K-CRAFT 하우스",
-      "floor": "B1",
-      "category": "fashion",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-29",
-      "venue": "지하 1층 아이코닉존",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "ending"
-      ],
-      "d_day": 2
+      "d_day": 13
     },
     {
       "id": "오니기리-고리짱",
@@ -106,7 +85,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "에스-에스더버니-x-트와이스-나연-콜라보",
@@ -127,7 +106,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "프라다-뷰티-신제품",
@@ -190,7 +169,7 @@
       "floor": "5F",
       "category": "fashion",
       "end_date": "2026-12-03",
-      "venue": "5층 행사장 ~ 12.03",
+      "venue": "5층 행사장 ~ 12.03 곧",
       "sources": [
         {
           "name": "팝업나우",
@@ -202,7 +181,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 6
+      "d_day": 3
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -242,7 +221,7 @@
       "floor": "5F",
       "category": "fashion",
       "end_date": "2026-12-03",
-      "venue": "5층 ~ 12.03",
+      "venue": "5층 ~ 12.03 곧",
       "sources": [
         {
           "name": "팝업나우",
@@ -254,7 +233,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 6
+      "d_day": 3
     },
     {
       "id": "스텔-퓨어-골드-바",
@@ -342,7 +321,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 10
     },
     {
       "id": "조르-조르조-모란디-특별전",
@@ -401,7 +380,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     }
   ],
   "notes": [
