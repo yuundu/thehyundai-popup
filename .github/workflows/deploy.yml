@@ -1,6 +1,6 @@
 name: 더현대 팝업 레이더 — 일일 수집 & GitHub Pages 배포
 
-# 평일 아침 08:49 KST = UTC 23:49
+# 평일 아침 07:30 KST = UTC 22:30 (일~목)
 on:
   schedule:
     - cron: "30 22 * * 0-4"
@@ -16,11 +16,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect-build-deploy:
+  collect-build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: 체크아웃
         uses: actions/checkout@v4
@@ -45,7 +42,12 @@ jobs:
             echo "스냅샷 변경 없음"
           else
             git commit -m "snapshot: $(TZ=Asia/Seoul date +%F)"
-            git push
+            if ! git push; then
+              # 동시에 실행된 다른 run이 main을 먼저 밀어 두면 reject됨
+              git fetch origin main
+              git rebase origin/main
+              git push
+            fi
           fi
 
       - name: Pages 설정
@@ -56,6 +58,16 @@ jobs:
         with:
           path: out
 
+  # deploy-pages가 같은 job에서 업로드 직후 아티팩트를 조회하면
+  # API에 아직 안 보여 "Found 0 artifact(s)"로 실패할 수 있음
+  # (actions/deploy-pages#451). 다음 job에서 배포하면 조회가 안정적임.
+  deploy:
+    needs: collect-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: GitHub Pages 배포
         id: deployment
         uses: actions/deploy-pages@v4
