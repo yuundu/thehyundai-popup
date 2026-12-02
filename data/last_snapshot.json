@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 07:28 KST",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03 02:43 KST",
+  "as_of": "2026-12-03",
   "store": "더현대 서울",
   "popups": [
     {
@@ -42,7 +42,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 11
+      "d_day": 10
     },
     {
       "id": "오니기리-고리짱",
@@ -65,48 +65,6 @@
       ],
       "first_seen": "2026-11-12",
       "confidence": 80
-    },
-    {
-      "id": "나연-x-에스더버니-팝업-스토어",
-      "name": "나연 X 에스더버니 팝업 스토어",
-      "floor": "B2",
-      "category": "fashion",
-      "start_date": "2026-11-26",
-      "end_date": "2026-12-02",
-      "venue": "지하 2층 팝업 센트럴",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
-    },
-    {
-      "id": "에스-에스더버니-x-트와이스-나연-콜라보",
-      "name": "에스 에스더버니 X 트와이스 나연 콜라보",
-      "floor": "B2",
-      "category": "fashion",
-      "start_date": "2026-11-26",
-      "end_date": "2026-12-02",
-      "venue": "지하 2층 팝업 센트럴",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
     },
     {
       "id": "프라다-뷰티-신제품",
@@ -162,7 +120,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 14
+      "d_day": 13
     },
     {
       "id": "다마-다마고치-탄생-30주년",
@@ -180,9 +138,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -232,9 +190,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "스텔-퓨어-골드-바",
@@ -322,7 +280,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "조르-조르조-모란디-특별전",
@@ -359,29 +320,6 @@
         }
       ],
       "confidence": 62
-    },
-    {
-      "id": "피크퍼포먼스",
-      "name": "피크퍼포먼스",
-      "floor": "4F",
-      "category": "fashion",
-      "start_date": "2026-11-05",
-      "end_date": "2026-12-02",
-      "venue": "4층",
-      "summary": "스포츠·아웃도어 브랜드 팝업. 출처별 종료일 안내가 달라 병기함.",
-      "sources": [
-        {
-          "name": "수동 검증(공식·플랫폼·언론 대조)",
-          "url": "https://thehyundaiseoul.ehyundai.com/",
-          "kind": "seed"
-        }
-      ],
-      "first_seen": "2026-11-05",
-      "confidence": 80,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
     }
   ],
   "notes": [
