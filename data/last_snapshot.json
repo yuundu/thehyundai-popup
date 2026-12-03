@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 02:43 KST",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04 06:41 KST",
+  "as_of": "2026-12-04",
   "store": "더현대 서울",
   "popups": [
     {
@@ -31,9 +31,6 @@
       "start_date": "2026-12-03",
       "end_date": "2026-12-13",
       "venue": "지하 1층 팝업 아이코닉",
-      "tags": [
-        "upcoming"
-      ],
       "sources": [
         {
           "name": "팝업나우",
@@ -42,7 +39,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 10
+      "d_day": 9
     },
     {
       "id": "오니기리-고리짱",
@@ -120,27 +117,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
-    },
-    {
-      "id": "다마-다마고치-탄생-30주년",
-      "name": "다마 다마고치 탄생 30주년",
-      "floor": "5F",
-      "category": "fashion",
-      "end_date": "2026-12-03",
-      "venue": "5층 행사장 ~ 12.03 곧",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
+      "d_day": 12
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -173,26 +150,6 @@
         }
       ],
       "confidence": 62
-    },
-    {
-      "id": "상수-상수리나무-아래-x-잊혀진-들판",
-      "name": "상수 상수리나무 아래 X 잊혀진 들판",
-      "floor": "5F",
-      "category": "fashion",
-      "end_date": "2026-12-03",
-      "venue": "5층 ~ 12.03 곧",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
     },
     {
       "id": "스텔-퓨어-골드-바",
@@ -283,7 +240,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 7
+      "d_day": 6
     },
     {
       "id": "조르-조르조-모란디-특별전",
