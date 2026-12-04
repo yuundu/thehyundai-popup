@@ -2,9 +2,17 @@
   "as_of": "2026-12-04",
   "previous_of": "2026-12-03",
   "counts": {
+    "added": 1,
     "removed": 2
   },
   "changes": [
+    {
+      "type": "added",
+      "id": "뮷즈-안녕하길",
+      "name": "뮷즈 안녕하길",
+      "floor": "5F",
+      "message": "🆕 신규 오픈: 뮷즈 안녕하길 (12-05~12-13) · 5층 에픽서울"
+    },
     {
       "type": "removed",
       "id": "다마-다마고치-탄생-30주년",

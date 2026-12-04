@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 07:29 KST",
+  "generated_at": "2026-12-04 20:10 KST",
   "as_of": "2026-12-04",
   "store": "더현대 서울",
   "popups": [
@@ -134,6 +134,27 @@
         }
       ],
       "confidence": 62
+    },
+    {
+      "id": "뮷즈-안녕하길",
+      "name": "뮷즈 안녕하길",
+      "floor": "5F",
+      "category": "fashion",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-13",
+      "venue": "5층 에픽서울",
+      "tags": [
+        "upcoming"
+      ],
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "d_day": 9
     },
     {
       "id": "베즐-베즐리-크리스마스",
