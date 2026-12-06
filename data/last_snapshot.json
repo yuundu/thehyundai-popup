@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 20:10 KST",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-07 07:28 KST",
+  "as_of": "2026-12-07",
   "store": "더현대 서울",
   "popups": [
     {
@@ -39,7 +39,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 9
+      "status": [
+        "ending"
+      ],
+      "d_day": 6
     },
     {
       "id": "오니기리-고리짱",
@@ -106,9 +109,6 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-16",
       "venue": "5층 웨이브 서울",
-      "tags": [
-        "upcoming"
-      ],
       "sources": [
         {
           "name": "팝업나우",
@@ -117,7 +117,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 12
+      "d_day": 9
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -143,9 +143,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-13",
       "venue": "5층 에픽서울",
-      "tags": [
-        "upcoming"
-      ],
+      "venue_alt": "5층 에픽서울 ~ 12.13",
       "sources": [
         {
           "name": "팝업나우",
@@ -154,7 +152,11 @@
         }
       ],
       "confidence": 62,
-      "d_day": 9
+      "status": [
+        "ending",
+        "conflict"
+      ],
+      "d_day": 6
     },
     {
       "id": "베즐-베즐리-크리스마스",
@@ -261,7 +263,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 6
+      "d_day": 3
     },
     {
       "id": "조르-조르조-모란디-특별전",
