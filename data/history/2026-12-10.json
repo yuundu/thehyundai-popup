@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 07:28 KST",
+  "generated_at": "2026-12-10 12:38 KST",
   "as_of": "2026-12-10",
   "store": "더현대 서울",
   "popups": [
@@ -65,6 +65,114 @@
       ],
       "first_seen": "2026-11-12",
       "confidence": 80
+    },
+    {
+      "id": "무음-mueum",
+      "name": "무음 MUEUM",
+      "floor": "B2",
+      "category": "fashion",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-13",
+      "venue": "지하 2층 하이츠 익스체인지",
+      "price": "아카이브 최대 81% 할인",
+      "summary": "26 윈터 시즌 발매 팝업. 단독 선발매 제품·베스트 아이템과 최대 81% 할인 아카이브 상품을 한자리에서. 구매금액별 기프트는 한정 수량.",
+      "sources": [
+        {
+          "name": "구함 여의도·영등포 팝업 가이드",
+          "url": "https://guham.co.kr/guide/popup/yeongdeungpo/",
+          "kind": "platform"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "confidence": 80,
+      "status": [
+        "new",
+        "ending"
+      ],
+      "d_day": 3
+    },
+    {
+      "id": "바우로-bowlow",
+      "name": "바우로 BOWLOW",
+      "floor": "B2",
+      "category": "fashion",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
+      "venue": "지하 2층 ATTAG 팝업 스페이스",
+      "price": "최대 30% 할인",
+      "summary": "포근한 겨울 데일리룩 컬렉션. 기간 중 최대 30% 할인, 방문객 전원 퍼퓸 2mL 증정(2종 중 택1), 구매금액별 기프트(15만 니트·30만 벨트·50만 후드집업·100만 레더 토트백).",
+      "sources": [
+        {
+          "name": "팝가 팝업 정보",
+          "url": "https://popga.co.kr/popup/20518",
+          "kind": "platform"
+        },
+        {
+          "name": "구함 여의도·영등포 팝업 가이드",
+          "url": "https://guham.co.kr/guide/popup/yeongdeungpo/",
+          "kind": "platform"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "confidence": 80,
+      "status": [
+        "new",
+        "ending"
+      ],
+      "d_day": 6
+    },
+    {
+      "id": "비알머드-brmud",
+      "name": "비알머드 BRMUD",
+      "floor": "B2",
+      "category": "beauty",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
+      "venue": "지하 2층 EQL 맞은편",
+      "summary": "'장미왕국의 상인' 콘셉트. 생화 장미 꽃잎을 담은 로즈 미스트(로즈 엑소좀 PDRN 세럼 미스트) 현장 체험, '사랑의 묘약 연성 게임' 참여 시 100% 당첨 선물 증정.",
+      "sources": [
+        {
+          "name": "팝플리 팝업 정보",
+          "url": "https://popply.co.kr/popup/6937",
+          "kind": "platform"
+        },
+        {
+          "name": "팝가 팝업 정보",
+          "url": "https://popga.co.kr/popup/20143",
+          "kind": "platform"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "confidence": 80,
+      "status": [
+        "new",
+        "ending"
+      ],
+      "d_day": 6
+    },
+    {
+      "id": "트루릴리젼-음양오행",
+      "name": "트루릴리젼 '음양오행'",
+      "floor": "B2",
+      "category": "fashion",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
+      "venue": "지하 2층 크리에이티브 그라운드 웨스트 팝업존",
+      "summary": "데님 헤리티지·빈티지 무드의 2027 FW 신상품과 협업 캡슐 컬렉션. 12/10~13 나흘간 '허슬' 스웨트셔츠·후디 선착순 한정 판매.",
+      "sources": [
+        {
+          "name": "테넌트뉴스 보도",
+          "url": "https://tnnews.co.kr/archives/301659",
+          "kind": "press"
+        }
+      ],
+      "first_seen": "2026-12-10",
+      "confidence": 80,
+      "status": [
+        "new",
+        "ending"
+      ],
+      "d_day": 6
     },
     {
       "id": "프라다-뷰티-신제품",
