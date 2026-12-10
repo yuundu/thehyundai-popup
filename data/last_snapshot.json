@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 12:38 KST",
+  "generated_at": "2026-12-10 19:37 KST",
   "as_of": "2026-12-10",
   "store": "더현대 서울",
   "popups": [
@@ -146,6 +146,27 @@
       "confidence": 80,
       "status": [
         "new",
+        "ending"
+      ],
+      "d_day": 6
+    },
+    {
+      "id": "트루-음양오행",
+      "name": "트루 음양오행",
+      "floor": "B2",
+      "category": "fashion",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
+      "venue": "지하 2층 크리에이티브 그라운드 웨스트 팝업 존",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "status": [
         "ending"
       ],
       "d_day": 6
