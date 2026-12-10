@@ -217,6 +217,78 @@ func Popups() []model.Popup {
 			return p
 		}(),
 
+		// ── B2: 2026-12-10 신규 오픈 4곳(자동 수집 누락분 수동 보강) ─────
+		func() model.Popup {
+			p := base("트루릴리젼 '음양오행'", model.FloorB2, model.CategoryFashion,
+				"2026-12-10", "2026-12-16", "지하 2층 크리에이티브 그라운드 웨스트 팝업존", "",
+				"데님 헤리티지·빈티지 무드의 2027 FW 신상품과 협업 캡슐 컬렉션. 12/10~13 나흘간 '허슬' 스웨트셔츠·후디 선착순 한정 판매.")
+			p.ID = "트루릴리젼-음양오행"
+			p.FirstSeen = "2026-12-10"
+			p.Sources = []model.Source{
+				{
+					Name: "테넌트뉴스 보도",
+					URL:  "https://tnnews.co.kr/archives/301659",
+					Kind: model.KindPress,
+				},
+			}
+			return p
+		}(),
+		func() model.Popup {
+			p := base("비알머드 BRMUD", model.FloorB2, model.CategoryBeauty,
+				"2026-12-10", "2026-12-16", "지하 2층 EQL 맞은편", "",
+				"'장미왕국의 상인' 콘셉트. 생화 장미 꽃잎을 담은 로즈 미스트(로즈 엑소좀 PDRN 세럼 미스트) 현장 체험, '사랑의 묘약 연성 게임' 참여 시 100% 당첨 선물 증정.")
+			p.ID = "비알머드-brmud"
+			p.FirstSeen = "2026-12-10"
+			p.Sources = []model.Source{
+				{
+					Name: "팝플리 팝업 정보",
+					URL:  "https://popply.co.kr/popup/6937",
+					Kind: model.KindPlatform,
+				},
+				{
+					Name: "팝가 팝업 정보",
+					URL:  "https://popga.co.kr/popup/20143",
+					Kind: model.KindPlatform,
+				},
+			}
+			return p
+		}(),
+		func() model.Popup {
+			p := base("바우로 BOWLOW", model.FloorB2, model.CategoryFashion,
+				"2026-12-10", "2026-12-16", "지하 2층 ATTAG 팝업 스페이스", "최대 30% 할인",
+				"포근한 겨울 데일리룩 컬렉션. 기간 중 최대 30% 할인, 방문객 전원 퍼퓸 2mL 증정(2종 중 택1), 구매금액별 기프트(15만 니트·30만 벨트·50만 후드집업·100만 레더 토트백).")
+			p.ID = "바우로-bowlow"
+			p.FirstSeen = "2026-12-10"
+			p.Sources = []model.Source{
+				{
+					Name: "팝가 팝업 정보",
+					URL:  "https://popga.co.kr/popup/20518",
+					Kind: model.KindPlatform,
+				},
+				{
+					Name: "구함 여의도·영등포 팝업 가이드",
+					URL:  "https://guham.co.kr/guide/popup/yeongdeungpo/",
+					Kind: model.KindPlatform,
+				},
+			}
+			return p
+		}(),
+		func() model.Popup {
+			p := base("무음 MUEUM", model.FloorB2, model.CategoryFashion,
+				"2026-12-10", "2026-12-13", "지하 2층 하이츠 익스체인지", "아카이브 최대 81% 할인",
+				"26 윈터 시즌 발매 팝업. 단독 선발매 제품·베스트 아이템과 최대 81% 할인 아카이브 상품을 한자리에서. 구매금액별 기프트는 한정 수량.")
+			p.ID = "무음-mueum"
+			p.FirstSeen = "2026-12-10"
+			p.Sources = []model.Source{
+				{
+					Name: "구함 여의도·영등포 팝업 가이드",
+					URL:  "https://guham.co.kr/guide/popup/yeongdeungpo/",
+					Kind: model.KindPlatform,
+				},
+			}
+			return p
+		}(),
+
 		// ── 1F ────────────────────────────────────────────────────────
 		func() model.Popup {
 			p := base("프라다 뷰티 신제품", model.Floor1F, model.CategoryBeauty,
