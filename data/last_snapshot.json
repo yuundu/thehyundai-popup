@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10 19:37 KST",
-  "as_of": "2026-12-10",
+  "generated_at": "2026-12-11 14:57 KST",
+  "as_of": "2026-12-11",
   "store": "더현대 서울",
   "popups": [
     {
@@ -42,7 +42,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "오니기리-고리짱",
@@ -86,10 +86,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "new",
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "바우로-bowlow",
@@ -116,10 +115,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "new",
         "ending"
       ],
-      "d_day": 6
+      "d_day": 5
     },
     {
       "id": "비알머드-brmud",
@@ -145,10 +143,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "new",
         "ending"
       ],
-      "d_day": 6
+      "d_day": 5
     },
     {
       "id": "트루-음양오행",
@@ -169,7 +166,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 6
+      "d_day": 5
     },
     {
       "id": "트루릴리젼-음양오행",
@@ -190,10 +187,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "new",
         "ending"
       ],
-      "d_day": 6
+      "d_day": 5
     },
     {
       "id": "프라다-뷰티-신제품",
@@ -251,7 +247,7 @@
         "ending",
         "conflict"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "김연-신인감독-김연경2-팝업-스토어",
@@ -272,7 +268,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 6
+      "d_day": 5
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -376,26 +372,6 @@
         }
       ],
       "confidence": 62
-    },
-    {
-      "id": "sn-snows",
-      "name": "SN SNOWS",
-      "floor": "UNKNOWN",
-      "category": "fashion",
-      "start_date": "2026-11-17",
-      "end_date": "2026-12-10",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
     },
     {
       "id": "조르-조르조-모란디-특별전",
