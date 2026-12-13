@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11 20:40 KST",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-14 07:27 KST",
+  "as_of": "2026-12-14",
   "store": "더현대 서울",
   "popups": [
     {
@@ -24,27 +24,6 @@
       "confidence": 62
     },
     {
-      "id": "드림-하이브-아티스트-시즌그리팅",
-      "name": "드림 하이브 아티스트 시즌그리팅",
-      "floor": "B1",
-      "category": "season",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-13",
-      "venue": "지하 1층 팝업 아이코닉",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "ending"
-      ],
-      "d_day": 2
-    },
-    {
       "id": "오니기리-고리짱",
       "name": "오니기리 고리짱",
       "floor": "B1",
@@ -65,30 +44,6 @@
       ],
       "first_seen": "2026-11-12",
       "confidence": 80
-    },
-    {
-      "id": "무음-mueum",
-      "name": "무음 MUEUM",
-      "floor": "B2",
-      "category": "fashion",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-13",
-      "venue": "지하 2층 하이츠 익스체인지",
-      "price": "아카이브 최대 81% 할인",
-      "summary": "26 윈터 시즌 발매 팝업. 단독 선발매 제품·베스트 아이템과 최대 81% 할인 아카이브 상품을 한자리에서. 구매금액별 기프트는 한정 수량.",
-      "sources": [
-        {
-          "name": "구함 여의도·영등포 팝업 가이드",
-          "url": "https://guham.co.kr/guide/popup/yeongdeungpo/",
-          "kind": "platform"
-        }
-      ],
-      "first_seen": "2026-12-10",
-      "confidence": 80,
-      "status": [
-        "ending"
-      ],
-      "d_day": 2
     },
     {
       "id": "바우로-bowlow",
@@ -117,7 +72,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "비알머드-brmud",
@@ -145,7 +100,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "트루-음양오행",
@@ -166,7 +121,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "트루릴리젼-음양오행",
@@ -189,7 +144,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "프라다-뷰티-신제품",
@@ -227,29 +182,6 @@
       "confidence": 62
     },
     {
-      "id": "뮷즈",
-      "name": "국립 뮷즈(MU:DS)",
-      "floor": "5F",
-      "category": "fashion",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-13",
-      "venue": "5층 에픽서울 ~ 12.13 곧",
-      "venue_alt": "5층 에픽서울",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "ending",
-        "conflict"
-      ],
-      "d_day": 2
-    },
-    {
       "id": "김연-신인감독-김연경2-팝업-스토어",
       "name": "김연 신인감독 김연경2 팝업 스토어",
       "floor": "5F",
@@ -268,7 +200,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 5
+      "d_day": 2
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -371,7 +303,8 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62
+      "confidence": 62,
+      "d_day": 13
     },
     {
       "id": "조르-조르조-모란디-특별전",
