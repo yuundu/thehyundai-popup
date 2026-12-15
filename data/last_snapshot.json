@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15 07:27 KST",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16 01:09 KST",
+  "as_of": "2026-12-16",
   "store": "더현대 서울",
   "popups": [
     {
@@ -67,9 +67,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "비알머드-brmud",
@@ -95,9 +95,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "트루-음양오행",
@@ -116,9 +116,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "트루릴리젼-음양오행",
@@ -139,9 +139,9 @@
       "first_seen": "2026-12-10",
       "confidence": 80,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "프라다-뷰티-신제품",
@@ -195,9 +195,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "더현-크리스마스-빌리지",
@@ -301,7 +301,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 12
+      "d_day": 11
     },
     {
       "id": "조르-조르조-모란디-특별전",
@@ -337,7 +337,8 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62
+      "confidence": 62,
+      "d_day": 14
     }
   ],
   "notes": [
