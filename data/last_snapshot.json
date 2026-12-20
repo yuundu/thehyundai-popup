@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 10:38 KST",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-21 07:29 KST",
+  "as_of": "2026-12-21",
   "store": "더현대 서울",
   "popups": [
     {
@@ -19,7 +19,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 10
     },
     {
       "id": "오니기리-고리짱",
@@ -93,7 +93,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 10
     },
     {
       "id": "베즐-베즐리-크리스마스",
@@ -110,7 +110,25 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 10
+    },
+    {
+      "id": "샵사-드림-홀리데이-클로젯",
+      "name": "샵사 드림 홀리데이 클로젯",
+      "floor": "5F",
+      "category": "fashion",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-31",
+      "venue": "5층 에픽서울",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "d_day": 10
     },
     {
       "id": "스텔-퓨어-골드-바",
@@ -128,7 +146,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 10
     },
     {
       "id": "치이-치이카와-클리닉",
@@ -167,7 +185,7 @@
       ],
       "first_seen": "2026-11-01",
       "confidence": 80,
-      "d_day": 13
+      "d_day": 10
     },
     {
       "id": "현대-하운드팟",
@@ -184,7 +202,49 @@
         }
       ],
       "confidence": 62,
-      "d_day": 9
+      "status": [
+        "ending"
+      ],
+      "d_day": 6
+    },
+    {
+      "id": "te-tea라미수",
+      "name": "TE TEA라미수",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "end_date": "2026-12-24",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "status": [
+        "ending"
+      ],
+      "d_day": 3
+    },
+    {
+      "id": "쿼드-쿼드쎄라",
+      "name": "쿼드 쿼드쎄라",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-23",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "status": [
+        "ending"
+      ],
+      "d_day": 2
     },
     {
       "id": "조르-조르조-모란디-특별전",
@@ -221,7 +281,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 12
+      "d_day": 9
     }
   ],
   "notes": [
