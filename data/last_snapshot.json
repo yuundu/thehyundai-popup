@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23 11:42 KST",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24 07:29 KST",
+  "as_of": "2026-12-24",
   "store": "더현대 서울",
   "popups": [
     {
@@ -63,13 +63,17 @@
       ],
       "first_seen": "2026-11-01",
       "confidence": 80,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "tea라미수",
       "name": "TEA라미수",
       "floor": "UNKNOWN",
       "category": "fashion",
+      "start_date": "2026-12-18",
       "end_date": "2026-12-24",
       "sources": [
         {
@@ -80,9 +84,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "가나디-우체국",
@@ -99,7 +103,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "베즐리-크리스마스",
@@ -115,7 +122,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "빅토리아-아르두이노",
@@ -148,7 +158,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "스텔라-아르투아-퓨어-골드-바",
@@ -165,7 +178,10 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
     },
     {
       "id": "와이쏘씨리얼즈",
@@ -174,9 +190,6 @@
       "category": "fashion",
       "start_date": "2026-12-24",
       "end_date": "2026-12-30",
-      "tags": [
-        "upcoming"
-      ],
       "sources": [
         {
           "name": "팝업나우",
@@ -188,7 +201,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 7
+      "d_day": 6
     },
     {
       "id": "조르조-모란디-특별전",
@@ -223,26 +236,6 @@
       "confidence": 62
     },
     {
-      "id": "쿼드쎄라",
-      "name": "쿼드쎄라",
-      "floor": "UNKNOWN",
-      "category": "fashion",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-23",
-      "sources": [
-        {
-          "name": "팝업나우",
-          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
-          "kind": "platform"
-        }
-      ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
-    },
-    {
       "id": "크리스마스-빌리지",
       "name": "크리스마스 빌리지",
       "floor": "UNKNOWN",
@@ -256,7 +249,30 @@
         }
       ],
       "confidence": 62,
-      "d_day": 8
+      "status": [
+        "ending"
+      ],
+      "d_day": 7
+    },
+    {
+      "id": "텔레토비",
+      "name": "텔레토비",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-30",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62,
+      "status": [
+        "ending"
+      ],
+      "d_day": 6
     },
     {
       "id": "하운드팟",
@@ -275,7 +291,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 4
+      "d_day": 3
     },
     {
       "id": "호카",
