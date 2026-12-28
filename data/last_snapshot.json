@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 11:16 KST",
-  "as_of": "2026-12-28",
+  "generated_at": "2026-12-29 07:28 KST",
+  "as_of": "2026-12-29",
   "store": "더현대 서울",
   "popups": [
     {
@@ -66,7 +66,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "가나디-우체국",
@@ -86,7 +86,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "베즐리-크리스마스",
@@ -105,7 +105,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "보우낸져",
@@ -122,9 +122,9 @@
       ],
       "confidence": 62,
       "status": [
-        "ending"
+        "closed"
       ],
-      "d_day": 1
+      "d_day": 0
     },
     {
       "id": "빅토리아-아르두이노",
@@ -160,7 +160,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "스텔라-아르투아-퓨어-골드-바",
@@ -180,7 +180,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "와이쏘씨리얼즈",
@@ -200,7 +200,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 2
+      "d_day": 1
     },
     {
       "id": "조르조-모란디-특별전",
@@ -233,7 +233,7 @@
         }
       ],
       "confidence": 62,
-      "d_day": 13
+      "d_day": 12
     },
     {
       "id": "크리스마스-빌리지",
@@ -252,7 +252,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 3
+      "d_day": 2
     },
     {
       "id": "텔레토비",
@@ -272,7 +272,7 @@
       "status": [
         "ending"
       ],
-      "d_day": 2
+      "d_day": 1
     },
     {
       "id": "호카",
