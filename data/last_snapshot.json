@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31 11:54 KST",
-  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01 07:35 KST",
+  "as_of": "2027-01-01",
   "store": "더현대 서울",
   "popups": [
     {
@@ -44,37 +44,12 @@
       "confidence": 80
     },
     {
-      "id": "크리스마스-인-뉴욕시티-빌리지",
-      "name": "크리스마스 인 뉴욕시티 빌리지",
-      "floor": "5F",
-      "category": "season",
-      "start_date": "2026-11-01",
-      "end_date": "2026-12-31",
-      "venue": "5층 사운즈 포레스트",
-      "price": "무료(사전예약제)",
-      "summary": "'Christmas in New York City' 테마. 1차 사전예약 진행 중.",
-      "waiting": "사전예약: 계정당 최대 4매 · 1시간 단위(10:30~18:30) · 예약 15분 초과 시 입장 불가. 예약 실패 시 2~4층 QR 현장 웨이팅 가능.",
-      "sources": [
-        {
-          "name": "수동 검증(공식·플랫폼·언론 대조)",
-          "url": "https://thehyundaiseoul.ehyundai.com/",
-          "kind": "seed"
-        }
-      ],
-      "first_seen": "2026-11-01",
-      "confidence": 80,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
-    },
-    {
-      "id": "가나디-우체국",
-      "name": "가나디 우체국",
+      "id": "tea라미수",
+      "name": "TEA라미수",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-31",
+      "start_date": "2027-12-18",
+      "end_date": "2027-12-24",
       "sources": [
         {
           "name": "팝업나우",
@@ -82,11 +57,39 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "status": [
-        "closed"
+      "confidence": 62
+    },
+    {
+      "id": "가나디-우체국",
+      "name": "가나디 우체국",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2027-12-15",
+      "end_date": "2027-12-31",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
       ],
-      "d_day": 0
+      "confidence": 62
+    },
+    {
+      "id": "딘토-겨울왕국곰돌이-푸",
+      "name": "딘토 겨울왕국·곰돌이 푸",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2027-12-24",
+      "end_date": "2027-12-30",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62
     },
     {
       "id": "미니지티mini-gt",
@@ -112,7 +115,7 @@
       "name": "베즐리 크리스마스",
       "floor": "UNKNOWN",
       "category": "season",
-      "end_date": "2026-12-31",
+      "end_date": "2027-12-31",
       "sources": [
         {
           "name": "팝업나우",
@@ -120,19 +123,30 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "status": [
-        "closed"
+      "confidence": 62
+    },
+    {
+      "id": "보우낸져",
+      "name": "보우낸져",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "end_date": "2027-12-29",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
       ],
-      "d_day": 0
+      "confidence": 62
     },
     {
       "id": "빅토리아-아르두이노",
       "name": "빅토리아 아르두이노",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-11-20",
-      "end_date": "2027-02-11",
+      "start_date": "2027-11-20",
+      "end_date": "2028-02-11",
       "sources": [
         {
           "name": "팝업나우",
@@ -147,8 +161,8 @@
       "name": "샵사이다 드림 홀리데이 클로젯",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-31",
+      "start_date": "2027-12-17",
+      "end_date": "2027-12-31",
       "sources": [
         {
           "name": "팝업나우",
@@ -156,19 +170,15 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
+      "confidence": 62
     },
     {
       "id": "스텔라-아르투아-퓨어-골드-바",
       "name": "스텔라 아르투아 퓨어 골드 바",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-11-10",
-      "end_date": "2026-12-31",
+      "start_date": "2027-11-10",
+      "end_date": "2027-12-31",
       "sources": [
         {
           "name": "팝업나우",
@@ -176,11 +186,7 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "status": [
-        "closed"
-      ],
-      "d_day": 0
+      "confidence": 62
     },
     {
       "id": "아바ava",
@@ -202,12 +208,28 @@
       "confidence": 62
     },
     {
+      "id": "와이쏘씨리얼즈",
+      "name": "와이쏘씨리얼즈",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2027-12-24",
+      "end_date": "2027-12-30",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62
+    },
+    {
       "id": "조르조-모란디-특별전",
       "name": "조르조 모란디 특별전",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-11-21",
-      "end_date": "2027-03-01",
+      "start_date": "2027-11-21",
+      "end_date": "2028-03-01",
       "sources": [
         {
           "name": "팝업나우",
@@ -222,8 +244,8 @@
       "name": "치이카와 클리닉",
       "floor": "UNKNOWN",
       "category": "fashion",
-      "start_date": "2026-11-27",
-      "end_date": "2027-01-10",
+      "start_date": "2027-11-27",
+      "end_date": "2028-01-10",
       "sources": [
         {
           "name": "팝업나우",
@@ -231,15 +253,30 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "d_day": 10
+      "confidence": 62
+    },
+    {
+      "id": "쿼드쎄라",
+      "name": "쿼드쎄라",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2027-12-17",
+      "end_date": "2027-12-23",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62
     },
     {
       "id": "크리스마스-빌리지",
       "name": "크리스마스 빌리지",
       "floor": "UNKNOWN",
       "category": "season",
-      "end_date": "2026-12-31",
+      "end_date": "2027-12-31",
       "sources": [
         {
           "name": "팝업나우",
@@ -247,11 +284,38 @@
           "kind": "platform"
         }
       ],
-      "confidence": 62,
-      "status": [
-        "closed"
+      "confidence": 62
+    },
+    {
+      "id": "텔레토비",
+      "name": "텔레토비",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "start_date": "2027-12-24",
+      "end_date": "2027-12-30",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
       ],
-      "d_day": 0
+      "confidence": 62
+    },
+    {
+      "id": "하운드팟",
+      "name": "하운드팟",
+      "floor": "UNKNOWN",
+      "category": "fashion",
+      "end_date": "2027-12-27",
+      "sources": [
+        {
+          "name": "팝업나우",
+          "url": "https://popupnow.plentyer.com/area/thehyundai-seoul/",
+          "kind": "platform"
+        }
+      ],
+      "confidence": 62
     },
     {
       "id": "호카",
